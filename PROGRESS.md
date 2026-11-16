@@ -25,9 +25,9 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Oct 25, 2026 | [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Easy | ☑️ |
 | Oct 25, 2026 | [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | ☑️ |
 | Oct 25, 2026 | [200. Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | ☑️ |
-| Oct 25, 2026 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | ⏳ |
-| Oct 25, 2026 | [90. Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | ⏳ |
-| Oct 25, 2026 | [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | ⏳ |
+| Oct 25, 2026 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | ☑️ |
+| Oct 25, 2026 | [90. Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | ☑️ |
+| Oct 25, 2026 | [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | ☑️ |
 | Oct 25, 2026 | [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | ⏳ |
 | Oct 25, 2026 | [2108. Find First Palindromic String in the Array](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | Easy | ⏳ |
 | Oct 25, 2026 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ⏳ |
