@@ -32,8 +32,8 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Oct 25, 2026 | [2108. Find First Palindromic String in the Array](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | Easy | ☑️ |
 | Oct 25, 2026 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | ☑️ |
 | Oct 25, 2026 | [151. Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | ☑️ |
-| Oct 25, 2026 | [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | ⏳ |
-| Oct 25, 2026 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | ⏳ |
+| Oct 25, 2026 | [345. Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | ☑️ |
+| Oct 25, 2026 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | ☑️ |
 | Oct 25, 2026 | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | ⏳ |
 | Oct 25, 2026 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | ⏳ |
 | Oct 25, 2026 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | ⏳ |
