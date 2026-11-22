@@ -38,7 +38,7 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Oct 25, 2026 | [54. Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | ☑️ |
 | Oct 25, 2026 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | ☑️ |
 | Oct 24, 2026 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | ☑️ |
-| Oct 24, 2026 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | ⏳ |
+| Oct 24, 2026 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | ☑️ |
 | Oct 21, 2026 | [628. Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | ⏳ |
 | Oct 21, 2026 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | ⏳ |
 | Oct 21, 2026 | [2733. Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | Easy | ⏳ |
