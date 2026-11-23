@@ -40,7 +40,7 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Oct 24, 2026 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | ☑️ |
 | Oct 24, 2026 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | ☑️ |
 | Oct 21, 2026 | [628. Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | ☑️ |
-| Oct 21, 2026 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | ⏳ |
+| Oct 21, 2026 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | ☑️ |
 | Oct 21, 2026 | [2733. Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | Easy | ⏳ |
 | Oct 7, 2026 | [1752. Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | ⏳ |
 | Oct 4, 2026 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | ⏳ |
