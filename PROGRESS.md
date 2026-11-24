@@ -17,6 +17,7 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 
 | Date | Problem | Difficulty | GitHub |
 |---|---|---|---|
+| Nov 18, 2026 | [2914. Minimum Number of Changes to Make Binary String Beautiful ](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful) | Medium | ☑️ |
 | Nov 11, 2026 | [01. Two Sum ](https://leetcode.com/problems/two-sum) | Easy | ☑️ |
 | Nov 13, 2026 | [02. Add Two Numbers ](https://leetcode.com/problems/add-two-numbers) | Medium | ☑️ |
 | Nov 10, 2026 | [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | ☑️ |
