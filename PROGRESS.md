@@ -44,7 +44,7 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Oct 21, 2026 | [268. Missing Number](https://leetcode.com/problems/missing-number/) | Easy | ☑️ |
 | Oct 21, 2026 | [2733. Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | Easy | ☑️ |
 | Oct 7, 2026 | [1752. Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy | ☑️ |
-| Oct 4, 2026 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | ⏳ |
+| Oct 4, 2026 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | ☑️ |
 | Oct 4, 2026 | [66. Plus One](https://leetcode.com/problems/plus-one/) | Easy | ⏳ |
 | Oct 4, 2026 | [2974. Minimum Number Game](https://leetcode.com/problems/minimum-number-game/) | Easy | ⏳ |
 | Oct 4, 2026 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | ⏳ |
