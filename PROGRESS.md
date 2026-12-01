@@ -50,7 +50,7 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Oct 4, 2026 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | ☑️ |
 | Oct 4, 2026 | [1502. Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence/) | Easy | ☑️ |
 | Oct 4, 2026 | [141. Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | ☑️ |
-| Oct 4, 2026 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | ⏳ |
+| Oct 4, 2026 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | ☑️ |
 | Sep 27, 2026 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | ⏳ |
 | Sep 26, 2026 | [263. Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | ⏳ |
 | Sep 26, 2026 | [2894. Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | ⏳ |
