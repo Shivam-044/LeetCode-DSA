@@ -54,8 +54,8 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Sep 27, 2026 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | ☑️ |
 | Sep 26, 2026 | [263. Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | ☑️ |
 | Sep 26, 2026 | [2894. Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | ☑️ |
-| Sep 23, 2026 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | ⏳ |
-| Sep 20, 2026 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | ⏳ |
+| Sep 23, 2026 | [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | ☑️ |
+| Sep 20, 2026 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | ☑️ |
 | Sep 19, 2026 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | ⏳ |
 | Sep 17, 2026 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | ⏳ |
 | Sep 17, 2026 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | ⏳ |
