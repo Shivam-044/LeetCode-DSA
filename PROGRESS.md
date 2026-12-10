@@ -58,7 +58,7 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Sep 20, 2026 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | ☑️ |
 | Sep 19, 2026 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | ☑️ |
 | Sep 17, 2026 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | ☑️ |
-| Sep 17, 2026 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | ⏳ |
+| Sep 17, 2026 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | ☑️ |
 | Sep 17, 2026 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | ⏳ |
 | Sep 16, 2026 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ⏳ |
 | Sep 13, 2026 | [1486. XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | ⏳ |
