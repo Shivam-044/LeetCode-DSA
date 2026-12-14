@@ -61,8 +61,8 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Sep 17, 2026 | [14. Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | ☑️ |
 | Sep 17, 2026 | [13. Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | ☑️ |
 | Sep 16, 2026 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | ☑️ |
-| Sep 13, 2026 | [1486. XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | ⏳ |
-| Sep 9, 2026 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | ⏳ |
+| Sep 13, 2026 | [1486. XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | ☑️ |
+| Sep 9, 2026 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | ☑️ |
 | Aug 30, 2026 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | ⏳ |
 | Aug 30, 2026 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | ⏳ |
 | Aug 30, 2026 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | ⏳ |
