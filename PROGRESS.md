@@ -66,8 +66,8 @@ Tracking my problem-solving journey, consistency, and progress in Data Structure
 | Aug 30, 2026 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | ☑️ |
 | Aug 30, 2026 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | ☑️ |
 | Aug 30, 2026 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | ☑️ |
-| Aug 30, 2026 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | ⏳ |
-| Aug 30, 2026 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | ⏳ |
+| Aug 30, 2026 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | ☑️ |
+| Aug 30, 2026 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | ☑️ |
 | Aug 30, 2026 | [1480. Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | ⏳ |
 
 ---
