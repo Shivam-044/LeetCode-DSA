@@ -72,14 +72,14 @@ Keep only the solution files that actually exist for that problem. In each probl
 | Dec 23, 2026 | [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 🕒 Verify / add |
 | Dec 23, 2026 | [193. Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | Easy | 🕒 Verify / add |
 | Dec 22, 2026 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | ☑️ Previously tracked |
-| Dec 22, 2026 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 🕒 Verify / add |
+| Dec 22, 2026 | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | ☑️ Added |
 | Dec 21, 2026 | [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard | 🕒 Verify / add |
 | Dec 20, 2026 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | 🕒 Verify / add |
 | Dec 19, 2026 | [1961. Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 🕒 Verify / add |
 | Dec 18, 2026 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | ☑️ Previously tracked |
 | Dec 18, 2026 | [3500. Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | 🕒 Verify / add |
 | Dec 17, 2026 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | ☑️ Previously tracked |
-| Dec 17, 2026 | [3872. Longest Arithmetic Sequence After Changing at Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | 🕒 Verify / add |
+| Dec 17, 2026 | [3872. Longest Arithmetic Sequence After Changing at Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | ☑️ Added |
 | Dec 16, 2026 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | ☑️ Previously tracked |
 | Dec 16, 2026 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 🕒 Verify / add |
 | Dec 15, 2026 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | ☑️ Previously tracked |
