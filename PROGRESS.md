@@ -81,7 +81,7 @@ Keep only the solution files that actually exist for that problem. In each probl
 | Dec 17, 2026 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | ☑️ Previously tracked |
 | Dec 17, 2026 | [3872. Longest Arithmetic Sequence After Changing at Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | ☑️ Added |
 | Dec 16, 2026 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | ☑️ Previously tracked |
-| Dec 16, 2026 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 🕒 Verify / add |
+| Dec 16, 2026 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | ☑️ Added |
 | Dec 15, 2026 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | ☑️ Previously tracked |
 | Dec 15, 2026 | [1992. Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 🕒 Verify / add |
 | Dec 14, 2026 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | Easy | ☑️ Previously tracked |
@@ -174,7 +174,7 @@ Keep only the solution files that actually exist for that problem. In each probl
 | May 22, 2026 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | 🕒 Verify / add |
 | May 22, 2026 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | 🕒 Verify / add |
 | May 22, 2026 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | 🕒 Verify / add |
-| Apr 29, 2026 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | 🕒 Verify / add |
+| Apr 29, 2026 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | ☑️ Added |
 
 ## 🧠 DSA Areas Represented
 
