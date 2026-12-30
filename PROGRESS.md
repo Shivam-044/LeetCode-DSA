@@ -171,9 +171,9 @@ Keep only the solution files that actually exist for that problem. In each probl
 | Jun 19, 2026 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | 🕒 Verify / add |
 | Jun 19, 2026 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | 🕒 Verify / add |
 | Jun 19, 2026 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | 🕒 Verify / add |
-| May 22, 2026 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | 🕒 Verify / add |
-| May 22, 2026 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | 🕒 Verify / add |
-| May 22, 2026 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | 🕒 Verify / add |
+| May 22, 2026 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | ☑️ Added |
+| May 22, 2026 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | ☑️ Added |
+| May 22, 2026 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | ☑️ Added |
 | Apr 29, 2026 | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | ☑️ Added |
 
 ## 🧠 DSA Areas Represented
