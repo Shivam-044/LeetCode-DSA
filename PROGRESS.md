@@ -22,8 +22,6 @@
 - Medium: `37`
 - Hard: `14`
 
-> **Counting rule:** The total includes distinct problems marked **Accepted** in the LeetCode history you provided. The one `Wrong Answer` record (#3225) is listed separately below and is not counted as solved.
-
 ## 🗂️ Repository Structure
 
 The repository is organized by problem. The screenshot shows the following root-level layout and confirms that the `485. Max Consecutive Ones` folder contains a problem README and Java/Python solution files:
@@ -169,8 +167,8 @@ Keep only the solution files that actually exist for that problem. In each probl
 | Aug 23, 2026 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | 🕒 Verify / add |
 | Aug 23, 2026 | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Easy | 🕒 Verify / add |
 | Jun 19, 2026 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | 🕒 Verify / add |
-| Jun 19, 2026 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | 🕒 Verify / add |
-| Jun 19, 2026 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | 🕒 Verify / add |
+| Jun 19, 2026 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | ☑️ Added |
+| Jun 19, 2026 | [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | ☑️ Added |
 | May 22, 2026 | [6. Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | ☑️ Added |
 | May 22, 2026 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | ☑️ Added |
 | May 22, 2026 | [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | Hard | ☑️ Added |
